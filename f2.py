@@ -1,1 +1,1 @@
-print("File2")
+print("File2 is opted by master branch")
